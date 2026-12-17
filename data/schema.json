@@ -1,0 +1,166 @@
+{
+  "repo": "fitbit-wearable-activity-telemetry",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "heartrate_seconds_merged.parquet",
+      "rows": 2483658,
+      "bytes": 7763550,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Time",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Value",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "minuteCaloriesNarrow_merged.parquet",
+      "rows": 1445040,
+      "bytes": 1700210,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Calories",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteCaloriesNarrow_merged.parquet",
+      "rows": 1325580,
+      "bytes": 1618642,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Calories",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteMETsNarrow_merged.parquet",
+      "rows": 1445040,
+      "bytes": 1502309,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "METs",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteStepsNarrow_merged.parquet",
+      "rows": 1445040,
+      "bytes": 1488961,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Steps",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteIntensitiesNarrow_merged.parquet",
+      "rows": 1445040,
+      "bytes": 1245142,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Intensity",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteMETsNarrow_merged.parquet",
+      "rows": 1325580,
+      "bytes": 1496509,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "METs",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "minuteStepsNarrow_merged.parquet",
+      "rows": 1325580,
+      "bytes": 1415872,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ActivityMinute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Steps",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
